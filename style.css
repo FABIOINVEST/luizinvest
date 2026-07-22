@@ -1207,6 +1207,177 @@ RESPONSIVO (rodapé, telas maiores)
     border-radius: 18px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
     margin-top: 20px;
+
+
+    /* =====================================================
+   RESPONSIVIDADE - LUIZ INVEST
+   Cole no FINAL do style.css
+===================================================== */
+
+*{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+img,
+video,
+iframe{
+    max-width:100%;
+    height:auto;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+/* ===== Desktop Grande ===== */
+@media (min-width:1440px){
+
+    .container{
+        width:90%;
+        max-width:1400px;
+        margin:auto;
+    }
+
+}
+
+/* ===== Notebook ===== */
+@media (max-width:1200px){
+
+    .container{
+        width:95%;
+        margin:auto;
+    }
+
+    .hero{
+        padding:80px 30px;
+    }
+
+}
+
+/* ===== Tablet ===== */
+@media (max-width:992px){
+
+    section{
+        padding:70px 25px;
+    }
+
+    .hero,
+    .sobre-content,
+    .contato-content,
+    .footer-content{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        gap:30px;
+    }
+
+    .empreendimentos-grid,
+    .grid,
+    .cards{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+}
+
+/* ===== Celular ===== */
+@media (max-width:768px){
+
+    section{
+        padding:60px 18px;
+    }
+
+    nav{
+        width:100%;
+    }
+
+    nav ul{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .hero{
+        padding:60px 20px;
+    }
+
+    .hero h1{
+        font-size:32px;
+        line-height:1.2;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .empreendimentos-grid,
+    .grid,
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .card,
+    .empreendimento{
+        width:100%;
+    }
+
+    .btn,
+    button{
+        width:100%;
+    }
+
+    input,
+    textarea,
+    select{
+        width:100%;
+    }
+
+    iframe{
+        width:100%;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}
+
+/* ===== Celulares pequenos ===== */
+@media (max-width:480px){
+
+    .hero{
+        padding:45px 15px;
+    }
+
+    .hero h1{
+        font-size:27px;
+    }
+
+    h2{
+        font-size:28px;
+    }
+
+    p{
+        font-size:15px;
+    }
+
+    .container{
+        width:94%;
+    }
+
+
 }
 
 
